@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azizbek Qaxramonov | Professional Web Dasturchi Portfoliosi</title>
+    <meta name="description" content="Azizbek Qaxramonov - Andijon viloyati, Andijon tumani. HTML, CSS va JavaScript bo'yicha professional front-end veb-dasturchi portfoliosi.">
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- NAVIGATSIYA (HEADER) -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
+                <span class="logo-text">Azizbek<span class="dot">.</span>dev</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Asosiy</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">Haqimda</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Ko'nikmalar</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Loyihalar</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Bog'lanish</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Maxfiy Admin kirish tugmasi -->
+                <button class="secret-admin-trigger" id="secretAdminTrigger" title="Maxfiy Admin Boshqaruvi">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span class="admin-btn-text">Admin</span>
+                </button>
+
+                <a href="#contact" class="btn btn-primary btn-sm header-cta">Aloqa</a>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ASOSIY QISM (HERO SECTION) -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-container">
+            <!-- Chap tomon: Ma'lumotlar -->
+            <div class="hero-content">
+                <div class="status-badge">
+                    <span class="pulsing-dot"></span>
+                    <span>Yangi loyihalar uchun ochiq</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Salom, men <br>
+                    <span class="highlight" id="profileName">Azizbek Qaxramonov</span>
+                </h1>
+
+                <p class="hero-role" id="profileRole">
+                    <i class="fa-solid fa-laptop-code"></i> Professional Front-End Web Dasturchi
+                </p>
+
+                <!-- Yashash joyi va Dinamik Saytlar soni hisoblagichi -->
+                <div class="location-counter-card">
+                    <div class="loc-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span class="sub-label">Yashash joyim:</span>
+                            <strong id="profileLocation">Andijon viloyati, Andijon tumani</strong>
+                        </div>
+                    </div>
+                    <div class="loc-divider"></div>
+                    <div class="counter-item">
+                        <i class="fa-solid fa-globe"></i>
+                        <div>
+                            <span class="sub-label">Yaratilgan loyihalar:</span>
+                            <strong class="count-highlight" id="heroProjectsCount">4 ta muvaffaqiyatli saytga ega</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="hero-description" id="profileBio">
+                    Men zamonaviy, tezkor, barcha qurilmalarga moslashuvchan (responsive) va inson psixologiyasiga yoqimli bo'lgan yuqori sifatli veb-saytlarni <strong>HTML, CSS va JavaScript</strong> texnologiyalari yordamida yarataman. Har bir loyihaga mas'uliyat va professional yondashaman.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-layer-group"></i> Loyihalarni ko'rish
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fa-solid fa-paper-plane"></i> Bog'lanish
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <span class="socials-label">Ijtimoiy tarmoqlar:</span>
+                    <div class="social-icons">
+                        <a href="https://t.me/qakhramonov_18" target="_blank" class="social-icon" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://github.com" target="_blank" class="social-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="tel:+99895" class="social-icon" title="Telefon"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- O'ng tomon: Rasm uchun maxsus professional joy -->
+            <div class="hero-image-wrapper">
+                <div class="avatar-card">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-frame">
+                        <img src="./rasmlar.jpg" alt="Azizbek Qaxramonov" id="profileImageDisplay" class="avatar-igm">
+                        <div class="avatar-overlay">
+                            <span class="avatar-tag"><i class="fa-solid fa-shield-check"></i> Web Dasturchi</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating Badges -->
+                    <div class="float-badge float-badge-1">
+                        <div class="float-icon"><i class="fa-brands fa-html5"></i></div>
+                        <div>
+                            <strong>Toza Kod</strong>
+                            <p>W3C standartlari</p>
+                        </div>
+                    </div>
+
+                    <div class="float-badge float-badge-2">
+                        <div class="float-icon green"><i class="fa-solid fa-bolt"></i></div>
+                        <div>
+                            <strong>Tezkor & Mos</strong>
+                            <p>Barcha qurilmalarda</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HAQIMDA (ABOUT SECTION) -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-user-check"></i> Tanishuv</span>
+                <h2 class="section-title">Men haqimda</h2>
+                <p class="section-subtitle">Sizning biznesingiz va g'oyalaringiz uchun sifatli raqamli yechimlar</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3>Zamonaviy Dizayn</h3>
+                    <p>Foydalanuvchi psixologiyasiga asoslangan, ko'zni charchatmaydigan, toza va estetik jihatdan mukammal interfeyslar.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-code-merge"></i></div>
+                    <h3>Moslashuvchanlik</h3>
+                    <p>Har qanday o'lchamdagi ekran: smartfon, planshet, noutbuk va katta monitorlarda birdek ideal ko'rinish kafolati.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Ishonchlilik & Mas'uliyat</h3>
+                    <p>Andijon viloyatida faoliyat yuritib, har bir buyurtmani vaqtida va kelishilgan talablar bo'yicha to'liq topshiraman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KO'NIKMALAR (SKILLS SECTION) -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-gears"></i> Texnologiyalar</span>
+                <h2 class="section-title">Men biladigan bilimlar</h2>
+                <p class="section-subtitle">Veb-dasturlash sohasidagi asosiy va mustahkam ko'nikmalarim</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- HTML5 -->
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-badge-icon html"><i class="fa-brands fa-html5"></i></div>
+                        <div class="skill-level">95%</div>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Semantik teglar, SEO optimizatsiyasi, qulay struktura va veb-standartlarga to'liq mos keluvchi mustahkam skelet.</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%;"></div>
+                    </div>
+                </div>
+
+                <!-- CSS3 -->
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-badge-icon css"><i class="fa-brands fa-css3-alt"></i></div>
+                        <div class="skill-level">92%</div>
+                    </div>
+                    <h3>CSS3 & Dizayn</h3>
+                    <p>Flexbox, CSS Grid, silliq animatsiyalar, media queries, yashil-oq premium ranglar palitrasi va responsive UI.</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92%;"></div>
+                    </div>
+                </div>
+
+                <!-- JavaScript (Java) -->
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-badge-icon js"><i class="fa-brands fa-js"></i></div>
+                        <div class="skill-level">88%</div>
+                    </div>
+                    <h3>JavaScript (Dinamika)</h3>
+                    <p>Interaktiv interfeyslar, DOM boshqaruvi, REST API & Telegram bot integratsiyasi, LocalStorage va zamonaviy mantiq.</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 88%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEN QILGAN SAYTLAR (PROJECTS SECTION) -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Portfolio</span>
+                <h2 class="section-title">Men qilgan saytlar</h2>
+                <p class="section-subtitle">
+                    Hozirda men yaratgan jami <span id="projectsCountHeading" class="badge-pill">4 ta</span> sayt mavjud.
+                </p>
+            </div>
+
+            <!-- Filter Categories -->
+            <div class="project-filters" id="projectFilters">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="landing">Landing Page</button>
+                <button class="filter-btn" data-filter="app">Veb-ilova</button>
+                <button class="filter-btn" data-filter="ecommerce">Internet Do'kon</button>
+            </div>
+
+            <!-- Dinamik Loyihalar Ro'yxati -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Javascript orqali render qilinadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BOG'LANISH VA TELEGRAM FORM (CONTACT SECTION) -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-envelope-open-text"></i> Aloqa</span>
+                <h2 class="section-title">Menga bog'lanish</h2>
+                <p class="section-subtitle">G'oyangiz bormi yoki yangi sayt kerakmi? Quyidagi formani to'ldiring, ma'lumotlaringiz darhol mening Telegramimga keladi!</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Chap tomon: Aloqa kartalari -->
+                <div class="contact-info-column">
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <h4>Dasturchi</h4>
+                            <p id="contactNameDisplay">Azizbek Qaxramonov</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div>
+                            <h4>Manzil</h4>
+                            <p id="contactLocationDisplay">Andijon viloyati, Andijon tumani</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fa-brands fa-telegram"></i></div>
+                        <div>
+                            <h4>Telegram Bot Integratsiyasi</h4>
+                            <p>Xabarlar to'g'ridan-to'g'ri Telegramga yetkaziladi</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h4>Ish vaqti</h4>
+                            <p>Dushanba - Shanba: 09:00 - 20:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- O'ng tomon: Telegramga yuboriladigan forma -->
+                <div class="contact-form-column">
+                    <form id="telegramContactForm" class="contact-form">
+                        <div class="form-title">
+                            <i class="fa-solid fa-paper-plane text-emerald"></i>
+                            <h3>Buyurtma va taklif qoldirish</h3>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="senderName"><i class="fa-solid fa-user"></i> Ism va Familiyangiz *</label>
+                            <input type="text" id="senderName" name="senderName" placeholder="Masalan: Sardor Aliyev" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="senderPhone"><i class="fa-solid fa-phone"></i> Telefon raqamingiz *</label>
+                            <input type="tel" id="senderPhone" name="senderPhone" placeholder="+998 90 123 45 67" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="senderMessage"><i class="fa-solid fa-message"></i> Qanday sayt kerak? (Xabar) *</label>
+                            <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Saytingiz turi, maqsadi yoki talablaringiz haqida yozing..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submitContactBtn">
+                            <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Xabarni Yuborish</span>
+                            <span class="btn-loader" style="display: none;"><i class="fa-solid fa-spinner fa-spin"></i> Yuborilmoqda...</span>
+                        </button>
+
+                        <p class="form-disclaimer">
+                            <i class="fa-solid fa-lock"></i> Ma'lumotlaringiz xavfsiz va to'g'ridan-to'g'ri Telegram bot orqali Azizbekka yuboriladi.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
+                    <span class="logo-text">Azizbek<span class="dot">.</span>dev</span>
+                </a>
+                <p>Professional front-end web dasturchi. Andijon viloyati, Andijon tumani.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Asosiy</a>
+                <a href="#about">Haqimda</a>
+                <a href="#skills">Ko'nikmalar</a>
+                <a href="#projects">Loyihalar</a>
+                <a href="#contact">Bog'lanish</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Azizbek Qaxramonov. Barcha huquqlar himoyalangan.</p>
+                <button class="footer-admin-link" id="footerAdminLink" title="Admin Tizimiga kirish">
+                    <i class="fa-solid fa-key"></i> Tizim boshqaruvi
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================= -->
+    <!-- 1. MAXFIY ADMIN KIRISH OYNASI (SECRET HUD / VAULT MODAL) -->
+    <!-- ======================================================= -->
+    <div class="secret-modal-backdrop" id="secretAuthModal">
+        <div class="secret-modal-content">
+            <div class="secret-scanner-line"></div>
+            
+            <button class="secret-modal-close" id="secretModalClose">&times;</button>
+            
+            <div class="secret-modal-header">
+                <div class="secret-badge">
+                    <i class="fa-solid fa-radiation"></i> MAXFIY TIZIM // RESTRICTED ACCESS
+                </div>
+                <h3>Xavfsiz Tizimga Kirish</h3>
+                <p>Faqat sayt egasi (Azizbek Qaxramonov) uchun ma'muriy boshqaruv konsoli.</p>
+            </div>
+
+            <div class="secret-modal-body">
+                <div class="secret-terminal-box">
+                    <code>&gt; SYSTEM STATUS: ENCRYPTED PORTAL ACTIVE</code><br>
+                    <code>&gt; ENTER SECURITY CLEARANCE KEY:</code>
+                </div>
+
+                <form id="secretAuthForm" class="secret-auth-form">
+                    <div class="secret-input-wrapper">
+                        <i class="fa-solid fa-lock secret-lock-icon"></i>
+                        <input type="password" id="secretPasswordInput" placeholder="Maxfiy parolni kiriting..." autocomplete="off" required>
+                        <button type="button" class="secret-eye-toggle" id="togglePasswordVisibility">
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+                    </div>
+
+                    <div class="secret-alert" id="secretAuthError" style="display: none;">
+                        <i class="fa-solid fa-triangle-exclamation"></i> 
+                        <span>Xatolik: Maxfiy parol noto'g'ri! Ruxsat etilmadi.</span>
+                    </div>
+
+                    <div class="secret-success" id="secretAuthSuccess" style="display: none;">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>PAROL TO'G'RI! Tizim ochilmoqda...</span>
+                    </div>
+
+                    <button type="submit" class="secret-submit-btn" id="secretAuthSubmitBtn">
+                        <i class="fa-solid fa-unlock-keyhole"></i> Tizimni ochish (Unlock)
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================= -->
+    <!-- 2. TO'LIQ ADMIN BOSHQARUV PANELI (FULL ADMIN DASHBOARD) -->
+    <!-- ======================================================= -->
+    <div class="admin-dashboard-backdrop" id="adminDashboardModal">
+        <div class="admin-dashboard-container">
+            <!-- Admin Header -->
+            <div class="admin-dash-header">
+                <div class="admin-dash-title">
+                    <div class="admin-badge"><i class="fa-solid fa-terminal"></i> ADMIN KONSOLI</div>
+                    <h2>Sayt Boshqaruv Markazi</h2>
+                    <p>Azizbek Qaxramonovning shaxsiy portfoliyasi sozlamalari</p>
+                </div>
+                <div class="admin-dash-actions">
+                    <button class="btn btn-outline btn-sm" id="adminLogoutBtn">
+                        <i class="fa-solid fa-right-from-bracket"></i> Chiqish
+                    </button>
+                </div>
+            </div>
+
+            <!-- Admin Stats Bar -->
+            <div class="admin-stats-bar">
+                <div class="stat-pill">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Jami loyihalar: <strong id="adminTotalProjectsCount">0</strong></span>
+                </div>
+                <div class="stat-pill">
+                    <i class="fa-brands fa-telegram"></i>
+                    <span>Telegram Bot: <strong id="adminTelegramStatus">Sozlangan</strong></span>
+                </div>
+                <div class="stat-pill">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Holat: <strong>Onlayn & Xavfsiz</strong></span>
+                </div>
+            </div>
+
+            <!-- Admin Navigation Tabs -->
+            <div class="admin-tabs">
+                <button class="admin-tab-btn active" data-tab="tabProjects">
+                    <i class="fa-solid fa-layer-group"></i> Loyihalarni Boshqarish
+                </button>
+                <button class="admin-tab-btn" data-tab="tabProfile">
+                    <i class="fa-solid fa-user-gear"></i> Shaxsiy Ma'lumotlar
+                </button>
+                <button class="admin-tab-btn" data-tab="tabTelegram">
+                    <i class="fa-brands fa-telegram"></i> Telegram Bot Sozlamalari
+                </button>
+            </div>
+
+            <!-- TAB 1: LOYIHALARNI BOSHQARISH -->
+            <div class="admin-tab-content active" id="tabProjects">
+                <div class="admin-grid-layout">
+                    <!-- Chap: Yangi loyiha qo'shish formasi -->
+                    <div class="admin-form-box">
+                        <h3 id="projectFormTitle"><i class="fa-solid fa-plus-circle text-emerald"></i> Yangi Sayt / Loyiha Qo'shish</h3>
+                        <p class="admin-form-desc">Kiritgan loyihangiz darhol saytda va hisoblagichda paydo bo'ladi.</p>
+
+                        <form id="adminProjectForm">
+                            <input type="hidden" id="editingProjectId" value="">
+
+                            <div class="input-group">
+                                <label for="projTitle">Loyiha Nomi *</label>
+                                <input type="text" id="projTitle" placeholder="Masalan: Milliy Taomlar Restorani" required>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="projCategory">Kategoriya *</label>
+                                <select id="projCategory" required>
+                                    <option value="landing">Landing Page</option>
+                                    <option value="app">Veb-ilova</option>
+                                    <option value="ecommerce">Internet Do'kon</option>
+                                </select>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="projDescription">Loyiha Tavsifi *</label>
+                                <textarea id="projDescription" rows="3" placeholder="Loyiha nima haqida, qanday muammoni hal qiladi..." required></textarea>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="projUrl">Sayt Havolasi (URL / Silka) *</label>
+                                <input type="url" id="projUrl" placeholder="https://misol-sayt.uz" required>
+                                <small class="input-help"><i class="fa-solid fa-info-circle"></i> Bu silka to'g'ridan-to'g'ri ko'rinmaydi. U div ostidagi yashil "Saytni ko'rish" tugmasiga bog'lanadi.</small>
+                            </div>
+
+                            <div class="input-group">
+                                <label>Loyiha Rasmi (Div ichidagi rasm) *</label>
+                                <div class="image-source-tabs">
+                                    <button type="button" class="img-src-tab active" id="btnImgUrlMode">Rasm Havolasi (URL)</button>
+                                    <button type="button" class="img-src-tab" id="btnImgFileMode">Fayl Yuklash</button>
+                                </div>
+                                <input type="url" id="projImageUrl" placeholder="https://images.unsplash.com/...">
+                                <input type="file" id="projImageFile" accept="image/*" style="display: none;">
+                                <div class="image-preview-box" id="projImagePreview">
+                                    <span>Rasm tanlanmadi</span>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="projTags">Texnologiyalar (Vergul bilan ajrating)</label>
+                                <input type="text" id="projTags" placeholder="HTML, CSS, JavaScript" value="HTML, CSS, JavaScript">
+                            </div>
+
+                            <div class="admin-form-actions">
+                                <button type="submit" class="btn btn-primary" id="saveProjectBtn">
+                                    <i class="fa-solid fa-floppy-disk"></i> Loyihani Saqlash
+                                </button>
+                                <button type="button" class="btn btn-outline" id="cancelEditBtn" style="display: none;">
+                                    Bekor qilish
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- O'ng: Mavjud loyihalar ro'yxati -->
+                    <div class="admin-list-box">
+                        <h3><i class="fa-solid fa-list-check text-emerald"></i> Mavjud Saytlar Ro'yxati</h3>
+                        <p class="admin-form-desc">Har bir loyihani tahrirlash yoki o'chirish huquqiga egasiz.</p>
+
+                        <div class="admin-projects-list" id="adminProjectsList">
+                            <!-- JS orqali loyihalar generatsiya qilinadi -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: SHAXSIY MA'LUMOTLAR -->
+            <div class="admin-tab-content" id="tabProfile">
+                <div class="admin-settings-card">
+                    <h3><i class="fa-solid fa-id-card text-emerald"></i> Shaxsiy Ma'lumotlarni Tahrirlash</h3>
+                    <p class="admin-form-desc">Bu yerdagi o'zgarishlar darhol saytning asosiy qismida yangilanadi.</p>
+
+                    <form id="adminProfileForm">
+                        <div class="admin-two-cols">
+                            <div class="input-group">
+                                <label for="settingsName">Ism va Familiya</label>
+                                <input type="text" id="settingsName" value="Azizbek Qaxramonov" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="settingsLocation">Yashash Joyi</label>
+                                <input type="text" id="settingsLocation" value="Andijon viloyati, Andijon tumani" required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="settingsRole">Kasb / Mutaxassislik</label>
+                            <input type="text" id="settingsRole" value="Professional Front-End Web Dasturchi" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="settingsBio">Haqida qisqacha</label>
+                            <textarea id="settingsBio" rows="3" required></textarea>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Asosiy Profil Rasmi (O'ng tomon uchun)</label>
+                            <div class="profile-img-control">
+                                <input type="url" id="settingsProfileImgUrl" placeholder="Rasm URL havolasi...">
+                                <span class="or-text">yoki</span>
+                                <label class="file-upload-btn">
+                                    <i class="fa-solid fa-upload"></i> Rasmni tanlash
+                                    <input type="file" id="settingsProfileImgFile" accept="image/*" style="display: none;">
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fa-solid fa-check-circle"></i> Ma'lumotlarni Yangilash
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- TAB 3: TELEGRAM BOT SOZLAMALARI -->
+            <div class="admin-tab-content" id="tabTelegram">
+                <div class="admin-settings-card">
+                    <h3><i class="fa-brands fa-telegram text-emerald"></i> Telegram Bot Parametrlari</h3>
+                    <p class="admin-form-desc">Saytdan kelgan buyurtmalar to'g'ridan-to'g'ri Telegramingizga tushishi uchun bot token va chat id kiritishingiz mumkin.</p>
+
+                    <div class="tg-guide-box">
+                        <h4><i class="fa-solid fa-lightbulb"></i> Botni qanday ulash mumkin?</h4>
+                        <ol>
+                            <li>Telegramda <strong>@BotFather</strong> ga kiring va <code>/newbot</code> buyrug'i bilan yangi bot yarating.</li>
+                            <li>BotFather bergan <strong>HTTP API Token</strong>ni quyidagi 1-maydonga kiriting.</li>
+                            <li>O'z botingizga kiring va <code>/start</code> tugmasini bosing.</li>
+                            <li>O'zingizning Telegram ID raqamingizni olish uchun <strong>@userinfobot</strong> ga kiring va olingan ID raqamni 2-maydonga kiriting.</li>
+                        </ol>
+                    </div>
+
+                    <form id="adminTelegramForm">
+                        <div class="input-group">
+                            <label for="settingsTgToken">Telegram Bot Token</label>
+                            <input type="text" id="settingsTgToken" placeholder="Masalan: 1234567890:ABCdefGHIjklMNOpqrsTUVwxyz">
+                            <small class="input-help">Shuningdek bu tokenni <code>app.js</code> faylining eng yuqori qismidagi o'zgaruvchida ham o'zgartirishingiz mumkin.</small>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="settingsTgChatId">Telegram Chat ID (Sizning profilingiz yoki guruh ID)</label>
+                            <input type="text" id="settingsTgChatId" placeholder="Masalan: 123456789">
+                        </div>
+
+                        <div class="admin-form-actions">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fa-solid fa-floppy-disk"></i> Bot Sozlamalarini Saqlash
+                            </button>
+                            <button type="button" class="btn btn-outline" id="btnTestTelegram">
+                                <i class="fa-solid fa-paper-plane"></i> Test Xabari Yuborish
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- MAIN JAVASCRIPT LOGIC (JAVA) -->
+    <script src="./app.js"></script>
+</body>
+</html>
